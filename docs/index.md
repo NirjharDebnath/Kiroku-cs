@@ -17,6 +17,7 @@ A comprehensive, modular, and mathematically rigorous open-access repository cov
 [🚀 Explore Programming](programming/01-data-types-operators.md){ .md-button .md-button--primary }
 [🌲 Explore Data Structures](data-structures/01-linear-matrices-linked-lists.md){ .md-button }
 [⚡ Explore Algorithms](algorithms/01-asymptotic-analysis-recurrences.md){ .md-button }
+[🏗️ Explore Architecture](coa/01-instruction-set-architecture-addressing-modes.md){ .md-button }
 [🗺️ Curriculum Roadmap](#curriculum-roadmap){ .md-button }
 
 </div>
@@ -83,6 +84,16 @@ A comprehensive, modular, and mathematically rigorous open-access repository cov
 
     [Explore Algorithms Notes →](algorithms/01-asymptotic-analysis-recurrences.md)
 
+-   ### 🏗️ Computer Organization & Architecture
+
+    ---
+
+    Instruction set architectures, addressing modes, ALU & floating-point arithmetic, control unit design, memory hierarchy & interleaving, cache architecture, instruction pipelining & hazards, I/O interfaces & DMA, and secondary storage disk scheduling.
+
+    **8 Modules • Ready**
+
+    [Explore Architecture Notes →](coa/01-instruction-set-architecture-addressing-modes.md)
+
 -   ### 🔍 Worked Problem Solutions & Case Studies
 
     ---
@@ -107,7 +118,7 @@ Below is the structured roadmap of subjects included and planned for the compend
 | **Data Structures** | Special Matrices, Linked Lists, Stacks, Queues, Binary Trees, BSTs, AVL Trees, Heaps, Graphs, Hashing | ✅ Ready | 8 Modules |
 | **Algorithms & Complexity** | Asymptotic Analysis ($\mathcal{O}, \Omega, \Theta$), Recurrences, Divide & Conquer, Sorting, Greedy, Dynamic Programming, Shortest Paths, NP-Completeness | ✅ Ready | 7 Modules |
 | **Worked Case Studies** | Step-by-step analytical traces, edge cases, recursion trees, pointer traps | ✅ Ready | 1 Module |
-| **Computer Organization & Architecture** | Machine Instructions, Addressing Modes, ALU, Data Path & Control Units, Pipelining, Cache Memory, Virtual Memory, I/O Organization | 📋 Planned | Future Track |
+| **Computer Organization & Architecture** | Machine Instructions, Addressing Modes, ALU, Data Path & Control Units, Memory Hierarchy, Cache Memory, Pipelining & Hazards, I/O & DMA, Secondary Storage | ✅ Ready | 8 Modules |
 | **Operating Systems** | Processes, Threads, CPU Scheduling, IPC, Synchronization & Semaphores, Deadlocks, Memory Management, Paging, File Systems | 📋 Planned | Future Track |
 | **Theory of Computation** | Regular Expressions, DFA / NFA, Context-Free Grammars, Pushdown Automata, Turing Machines, Decidability | 📋 Planned | Future Track |
 | **Compiler Design** | Lexical Analysis, Parsing (LL/LR), Syntax-Directed Translation, Intermediate Code Generation, Runtime Environments, Code Optimization | 📋 Planned | Future Track |

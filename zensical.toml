@@ -36,6 +36,16 @@ nav = [
     { "06. Graph Algorithms & Shortest Paths" = "algorithms/06-graph-algorithms-shortest-paths.md" },
     { "07. NP-Completeness & Advanced Topics" = "algorithms/07-np-completeness-advanced-topics.md" },
   ]},
+  { "Computer Organization & Architecture" = [
+    { "01. Instruction Set Architecture & Addressing Modes" = "coa/01-instruction-set-architecture-addressing-modes.md" },
+    { "02. ALU, Data Path & Floating-Point Arithmetic" = "coa/02-alu-data-path-floating-point.md" },
+    { "03. Control Unit Design" = "coa/03-control-unit-design.md" },
+    { "04. Memory Organization & Interfacing" = "coa/04-memory-organization-interfacing.md" },
+    { "05. Cache Memory Architecture" = "coa/05-cache-memory-architecture.md" },
+    { "06. Instruction Pipelining & Hazards" = "coa/06-instruction-pipelining-hazards.md" },
+    { "07. I/O Interface, Interrupts & DMA" = "coa/07-io-interface-interrupts-dma.md" },
+    { "08. Secondary Storage & Disk Scheduling" = "coa/08-secondary-storage-disk-scheduling.md" },
+  ]},
   { "GATE PYQs & Solutions" = [
     { "Recent GATE Papers (2024 - 2026)" = "gate-pyq/recent-gate-solutions.md" },
   ]},
